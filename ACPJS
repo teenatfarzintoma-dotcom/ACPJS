@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Array Project</h2>
+        <p id="demo"></p>
+
+        <script>
+            var student = {
+                name: 'Jayden',
+                age: '18',
+                Grade: '12',
+                hobbies: 'Getting wrecked and marked by Ivan',
+                Best_friend: 'Alan'
+            };
+
+            var color = ["white", "black", "red", "green", "blue"];
+            
+            document.write("Student name is: " + student.name + "<br>");
+            document.write("Student Best Friend is: " + student.Best_friend + "<br><br>");
+            document.write("Before Popping the colors are: " + color.join("^") + "<br>");
+            document.write("My favorite color is: " + color[3] + "<br><br>");
+            color.pop();
+            document.write("After Popping the colors are: " + color.join("*"));
+
+        </script>
+    </body>
+</html>
